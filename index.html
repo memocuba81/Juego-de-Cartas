@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Casino App - Mayor o Menor</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="app">
+
+  <!-- HEADER APP -->
+  <div class="header">
+    <div class="logo">🎰 CASINO APP</div>
+    <div class="coins">💰 <span id="coins">100</span></div>
+  </div>
+
+  <div class="scoreboard">
+    <div>Score: <span id="score">0</span></div>
+    <div>Best: <span id="best">0</span></div>
+  </div>
+
+  <div class="table">
+    <img id="currentCard" class="card">
+    <img id="nextCard" class="card hidden">
+  </div>
+
+  <div class="buttons">
+    <button id="highBtn">⬆ Mayor</button>
+    <button id="lowBtn">⬇ Menor</button>
+  </div>
+
+  <button id="resetBtn" class="reset">🔄 Reiniciar</button>
+
+  <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
